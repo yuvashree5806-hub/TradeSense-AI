@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trading Decisions · TradeSense AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside id="sidebar"></aside>
+    <div class="main-wrap">
+      <header class="topbar">
+        <div>
+          <button id="navToggle" class="btn btn-ghost" type="button">Menu</button>
+          <p class="page-kicker">Model output</p>
+          <h1 class="page-title">Trading decisions</h1>
+        </div>
+        <div class="toolbar">
+          <select id="symbolSelect"></select>
+          <label class="muted"><input id="persistBox" type="checkbox" checked /> Save to history</label>
+          <button class="btn btn-primary" id="runBtn" type="button">Generate</button>
+        </div>
+      </header>
+      <main class="page">
+        <section class="grid grid-2">
+          <article class="card" id="decisionRoot"></article>
+          <article class="card">
+            <h3>Watchlist recommendations</h3>
+            <div id="signalList"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="/js/config.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/ui.js"></script>
+  <script src="/js/layout.js"></script>
+  <script src="/js/pages/decisions.js"></script>
+</body>
+</html>

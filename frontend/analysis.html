@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stock Analysis · TradeSense AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside id="sidebar"></aside>
+    <div class="main-wrap">
+      <header class="topbar">
+        <div>
+          <button id="navToggle" class="btn btn-ghost" type="button">Menu</button>
+          <p class="page-kicker">Market structure</p>
+          <h1 class="page-title">Stock analysis</h1>
+        </div>
+        <div class="toolbar">
+          <select id="symbolSelect"></select>
+          <select id="periodSelect"></select>
+          <button class="btn btn-primary" id="runBtn" type="button">Analyze</button>
+        </div>
+      </header>
+      <main class="page">
+        <section class="grid grid-2">
+          <article class="card">
+            <h3>Candlestick chart</h3>
+            <div id="candleChart" class="chart-box"></div>
+          </article>
+          <article class="card" id="scoresPanel"></article>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="https://unpkg.com/lightweight-charts@4.2.3/dist/lightweight-charts.standalone.production.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="/js/config.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/ui.js"></script>
+  <script src="/js/layout.js"></script>
+  <script src="/js/charts.js"></script>
+  <script src="/js/pages/analysis.js"></script>
+</body>
+</html>
